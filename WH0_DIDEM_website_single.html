@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WH0.DIDEM | Beauty Studio</title>
+<style>
+:root{--black:#0b0b0d;--cream:#fffaf5;--gold:#c9a45b;--muted:#777;--line:#e9e1d7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--black);line-height:1.5}
+a{text-decoration:none;color:inherit}
+nav{height:74px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.logo{font-weight:900;letter-spacing:2px;font-size:20px}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:28px;font-size:14px}
+.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--black);color:#fff;padding:14px 22px;border-radius:4px;font-weight:700;font-size:13px;letter-spacing:.5px}
+.btn.gold{background:var(--gold);color:#111}
+.hero{min-height:650px;padding:70px 7%;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.kicker{text-transform:uppercase;letter-spacing:3px;color:var(--gold);font-size:12px;font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(48px,7vw,86px);line-height:.95;letter-spacing:-4px;margin-bottom:24px}
+.hero p{max-width:520px;color:#555;font-size:17px;margin-bottom:30px}
+.heroimg{height:510px;background:linear-gradient(145deg,#ddd1c3,#8e8172);display:flex;align-items:end;justify-content:center;overflow:hidden}
+.heroimg div{font-size:70px;font-weight:900;color:rgba(255,255,255,.75);letter-spacing:-5px;padding-bottom:40px}
+.section{padding:85px 7%}
+.section.dark{background:var(--black);color:#fff}
+.heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px;gap:30px}
+.heading h2{font-size:42px;letter-spacing:-1.5px}
+.heading p{max-width:450px;color:#777}
+.dark .heading p{color:#bbb}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);padding:28px;min-height:190px}
+.card h3{font-size:20px;margin-bottom:9px}
+.price{font-weight:800;color:var(--gold);font-size:18px;margin-top:20px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.aboutbox{background:#eee4d8;min-height:380px;display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:900;color:#fff}
+.about p{color:#555;margin:20px 0 25px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.g{height:260px;background:#d8cec2;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:18px}
+.g:nth-child(2){background:#b8aa9c}.g:nth-child(3){background:#958879}.g:nth-child(4){background:#c2b3a4}.g:nth-child(5){background:#aa9b8c}.g:nth-child(6){background:#817568}
+.policy{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.policy div{border-top:1px solid #333;padding:22px 0}
+.policy h3{margin-bottom:8px}
+.policy p{color:#bbb;font-size:14px}
+.cta{text-align:center;padding:90px 7%;background:#efe4d7}
+.cta h2{font-size:48px;letter-spacing:-2px;margin-bottom:15px}
+.cta p{color:#666;margin-bottom:28px}
+footer{background:#09090a;color:#aaa;padding:35px 7%;display:flex;justify-content:space-between;font-size:13px}
+@media(max-width:800px){
+.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:45px}.heroimg{height:360px}
+.cards,.gallery,.policy,.about{grid-template-columns:1fr}.section{padding:65px 6%}.heading{display:block}.heading h2{margin-bottom:12px}
+.aboutbox{min-height:280px}footer{display:block}footer p{margin-top:10px}h1{letter-spacing:-3px}
+}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#">WH0<span>.DIDEM</span></a>
+  <div class="navlinks">
+    <a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#policies">Policies</a>
+  </div>
+  <a class="btn gold" href="#book">BOOK NOW</a>
+</nav>
+
+<section class="hero">
+  <div>
+    <div class="kicker">Hair • Nails • Beauty</div>
+    <h1>YOUR LOOK.<br>YOUR WAY.</h1>
+    <p>Beauty services made for you. Come get your hair and nails done in a comfortable, personal studio experience.</p>
+    <a class="btn" href="#book">BOOK YOUR APPOINTMENT</a>
+  </div>
+  <div class="heroimg"><div>BEAUTY</div></div>
+</section>
+
+<section class="section" id="services">
+  <div class="heading"><h2>Services</h2><p>Choose your service and let’s create a look you love.</p></div>
+  <div class="cards">
+    <div class="card"><h3>Hair</h3><p>Protective styles, extensions, quick weaves and more.</p><div class="price">Starting at $—</div></div>
+    <div class="card"><h3>Nails</h3><p>Acrylic, gel, press-ons and custom nail designs.</p><div class="price">Starting at $—</div></div>
+    <div class="card"><h3>Custom Sets</h3><p>Personalized sets designed around your style.</p><div class="price">Starting at $—</div></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="about">
+    <div class="aboutbox">W.D.</div>
+    <div>
+      <div class="kicker">About the artist</div>
+      <h2>Beauty that feels like YOU.</h2>
+      <p>I’m here to give you a beauty experience that is creative, comfortable and made around your vision. Whether you’re coming for a fresh set, a new hairstyle, or a full look, every appointment is about making you feel confident.</p>
+      <a class="btn" href="#book">LET'S GET YOU BOOKED</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="heading"><h2>Recent Work</h2><p>Add your best hair and nail photos here.</p></div>
+  <div class="gallery">
+    <div class="g">PHOTO 01</div><div class="g">PHOTO 02</div><div class="g">PHOTO 03</div>
+    <div class="g">PHOTO 04</div><div class="g">PHOTO 05</div><div class="g">PHOTO 06</div>
+  </div>
+</section>
+
+<section class="section dark" id="policies">
+  <div class="heading"><h2>Before You Book</h2><p>Please read the policies before submitting your appointment request.</p></div>
+  <div class="policy">
+    <div><h3>Deposits</h3><p>A booking deposit is required to secure your appointment. Deposits are non-refundable.</p></div>
+    <div><h3>Rescheduling</h3><p>One reschedule is allowed with at least 24 hours notice.</p></div>
+    <div><h3>Late Policy</h3><p>Please arrive on time. Late arrivals may result in an additional fee or cancellation.</p></div>
+    <div><h3>Guests</h3><p>No extra guests unless approved in advance.</p></div>
+  </div>
+</section>
+
+<section class="cta" id="book">
+  <h2>Ready for your next look?</h2>
+  <p>Click below to start your booking request.</p>
+  <a class="btn gold" href="mailto:BOOKING@YOURDOMAIN.COM?subject=Booking Request">BOOK NOW</a>
+</section>
+
+<footer>
+  <div>© 2026 WH0.DIDEM</div>
+  <p>Hair • Nails • Beauty</p>
+</footer>
+</body>
+</html>
